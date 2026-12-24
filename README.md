@@ -6,7 +6,7 @@
 
 ## 🙋‍♂️ About Me
 
-- 🔭 I’m currently working on **Porject**
+- 🔭 I’m currently working on **Project**
 
 - 🌱 I’m currently learning **Web skills and Cyber tools.**
 
