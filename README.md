@@ -1,16 +1,14 @@
 <a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Astro</h1>
-<h3 align="center">I'm a passionate Full Stack Developer from France.</h3>
+<h3 align="center">I'm a developer and a cybersecurity enthusiast.</h3>
 
 
 ## 🙋‍♂️ About Me
 
-- 🔭 I’m currently working on **[Web site](https://devfr.xyz/)**
+- 🔭 I’m currently working on **Porject**
 
-- 🌱 I’m currently learning **html css and swift.**
-
-- 👨‍💻 All of my projects are available at **[My Portfolio](#)**
+- 🌱 I’m currently learning **Web skills and Cyber tools.**
 
 - ⚡ Fun fact **I play games and like dev.**
 
@@ -52,11 +50,6 @@
   <br/>
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 
-
-<br/>
-<br/>
-
-<a href="https://github.com/Astro-Dev-fr/github-readme-activity-graph"><img alt="Subham Raoniar's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Astro-Dev-fr&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
 
 <br/>
 <br/>
